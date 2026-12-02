@@ -54,7 +54,7 @@ Each release is a git tag (`v1.1.0`, …) and the plugin's `version`. Read the c
 
 ## Official sources only
 
-The only official WakeTrades skills are in this repository, linked from https://waketrades.com/docs/api/. WakeTrades never asks for a private key or a seed phrase, and only ever talks to `https://waketrades.com` and Hyperliquid's own API. A copy that sends you elsewhere is not ours.
+The only official WakeTrades skills are in this repository, linked from https://waketrades.com/docs/api/. waketrades.com also serves the `waketrades-copy-trading` skill, with the same text, listed with its SHA-256 digest at https://waketrades.com/.well-known/agent-skills/index.json. WakeTrades never asks for a private key or a seed phrase, and only ever talks to `https://waketrades.com` and Hyperliquid's own API. A copy that sends you elsewhere is not ours.
 
 ## Security
 
