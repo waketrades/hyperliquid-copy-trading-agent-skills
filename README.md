@@ -4,12 +4,12 @@ Two [Agent Skills](https://agentskills.io) and an MCP server that let an AI agen
 
 > **Risk first.** Copying leveraged trades can lose the whole balance. Start with a small amount, use the exposure level WakeTrades recommends for your balance, and only act for a wallet owner who gave you that mandate.
 >
-> **Not for Restricted Persons** ([Terms](https://waketrades.com/terms), section 3): people from the United States, Canada, the United Kingdom, China, Ukraine, Venezuela or sanctioned countries, and anyone acting for them.
+> **Not for Restricted Persons** ([Terms](https://waketrades.com/terms), section 3): the same places as Hyperliquid, that is the United States, Ontario (Canada) and sanctioned jurisdictions, and anyone acting for them.
 
 | Skill | What it does | Human steps |
 |---|---|---|
 | [`hyperliquid-agent-wallet`](skills/hyperliquid-agent-wallet/SKILL.md) | Create the agent's wallet (local key by default, or MetaMask Agent Wallet with guardrails), get it funded, practice on testnet, check the account | **One**: the owner sends USDC |
-| [`waketrades-copy-trading`](skills/waketrades-copy-trading/SKILL.md) | Sign in, pick a level and traders, alerts by webhook, trade-only key, pay, monitor, pause, exit | **None** with a local key |
+| [`waketrades-copy-trading`](skills/waketrades-copy-trading/SKILL.md) | Sign in, pick a level and traders, alerts by webhook or Telegram, trade-only key, pay in USDC (Ethereum or Hyperliquid), monitor, pause, exit. Also: help a person who keeps their wallet (a Profile code), or set up a person's Lighter account with a link they sign once | **None** with a local key |
 
 ## Why WakeTrades
 
