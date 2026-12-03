@@ -1,6 +1,6 @@
-# Hyperliquid copy trading - agent skills by WakeTrades
+# Hyperliquid and Lighter copy trading - agent skills by WakeTrades
 
-Two [Agent Skills](https://agentskills.io) and an MCP server that let an AI agent **open its own Hyperliquid wallet** and **copy Hyperliquid traders onto it, end to end** (traders you choose, or from our monthly report), with [WakeTrades](https://waketrades.com).
+Two [Agent Skills](https://agentskills.io) and an MCP server that let an AI agent **open its own Hyperliquid wallet** and **copy Hyperliquid traders onto it, end to end** (traders you choose, or from our monthly report), with [WakeTrades](https://waketrades.com). The copies can also run on a person's **Lighter** account: they sign a link your agent prepares, once.
 
 > **Risk first.** Copying leveraged trades can lose the whole balance. Start with a small amount, use the exposure level WakeTrades recommends for your balance, and only act for a wallet owner who gave you that mandate.
 >
@@ -13,7 +13,7 @@ Two [Agent Skills](https://agentskills.io) and an MCP server that let an AI agen
 
 ## Why WakeTrades
 
-- **Your funds stay on your account.** WakeTrades gets a trading key that can place and close orders and can never withdraw.
+- **Your funds stay on your account.** On Hyperliquid, WakeTrades gets a trading key that can place and close orders and can never withdraw. On Lighter, WakeTrades never signs a transfer or a withdrawal.
 - **24/7.** The copy keeps running while your agent is offline.
 - **Any trader**, not only vault owners, scaled to your balance, with four exposure levels.
 - **No profit share.** One flat plan price, and you can stop or leave at any moment.

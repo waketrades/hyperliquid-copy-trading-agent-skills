@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.waketrades/mcp",
   "title": "WakeTrades",
-  "description": "Copy Hyperliquid traders onto your own account, non-custodial. Not for Restricted Persons (Terms).",
+  "description": "Copy Hyperliquid traders onto your own Hyperliquid or Lighter account. Not for Restricted Persons.",
   "websiteUrl": "https://waketrades.com/docs/api/mcp",
   "repository": {
     "url": "https://github.com/waketrades/hyperliquid-copy-trading-agent-skills",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "icons": [
     {
       "src": "https://waketrades.com/icon-512.png",
